@@ -1,0 +1,2 @@
+level_id,level_name,game_title,subtitle,intro_text,intro_tips,start_button,task_panel_title,room_width,room_height,bg_color,npc_name,npc_mood,trash_target,boyfriend_target
+level1,林夏的客厅,断舍离,叙事整理游戏 · Web Demo,林夏刚分手，情绪低落，房间乱成一团。帮她整理房间，在过程中理解她的故事。,点击垃圾 → 自动飞入垃圾袋|点击可整理物 → 再点击放置|拖拽前男友物品 → 放入纸箱|点击剧情物品 → 解锁新话题,开始整理,今日整理目标,900,620,#c8b8a8,林夏,低落,20,8

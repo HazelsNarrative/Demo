@@ -1,0 +1,5 @@
+level_id,task_key,task_type,icon,display_label,sort_order,zone_id
+level1,trash,trash,🗑,垃圾,1,
+level1,sofa_zone,zone,🛋,沙发区域,2,sofa_zone
+level1,carpet_zone,zone,🧶,地毯区域,3,carpet_zone
+level1,boyfriend,boyfriend,📦,前男友物品,4,

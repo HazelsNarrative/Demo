@@ -1,0 +1,3 @@
+level_id,zone_id,zone_label,clean_condition,points
+level1,sofa_zone,沙发区域,noItems,70,120|370,120|370,260|70,260
+level1,carpet_zone,地毯区域,noItems,235,289|665,289|665,486|235,486

@@ -1,0 +1,454 @@
+{
+  "id": "level1",
+  "name": "林夏的客厅",
+  "ui": {
+    "gameTitle": "断舍离",
+    "subtitle": "叙事整理游戏 · Web Demo",
+    "introText": "林夏刚分手，情绪低落，房间乱成一团。帮她整理房间，在过程中理解她的故事。",
+    "introTips": [
+      "点击垃圾 → 自动飞入垃圾袋",
+      "点击可整理物 → 再点击放置",
+      "拖拽前男友物品 → 放入纸箱",
+      "点击剧情物品 → 解锁新话题"
+    ],
+    "startButtonText": "开始整理",
+    "taskPanelTitle": "今日整理目标"
+  },
+  "room": {
+    "width": 900,
+    "height": 620,
+    "backgroundColor": "#c8b8a8"
+  },
+  "objectives": {
+    "trash": 20,
+    "boyfriend": 8,
+    "zones": [
+      "sofa_zone",
+      "carpet_zone"
+    ]
+  },
+  "npc": {
+    "name": "林夏",
+    "mood": "低落"
+  },
+  "tasks": [
+    {
+      "key": "trash",
+      "type": "trash",
+      "icon": "🗑",
+      "label": "垃圾"
+    },
+    {
+      "key": "sofa_zone",
+      "type": "zone",
+      "icon": "🛋",
+      "label": "沙发区域",
+      "zoneId": "sofa_zone"
+    },
+    {
+      "key": "carpet_zone",
+      "type": "zone",
+      "icon": "🧶",
+      "label": "地毯区域",
+      "zoneId": "carpet_zone"
+    },
+    {
+      "key": "boyfriend",
+      "type": "boyfriend",
+      "icon": "📦",
+      "label": "前男友物品"
+    }
+  ],
+  "zones": [
+    {
+      "id": "sofa_zone",
+      "name": "sofa_zone",
+      "label": "沙发区域",
+      "cleanCondition": "noItems",
+      "points": [
+        {
+          "x": 70
+        }
+      ]
+    },
+    {
+      "id": "carpet_zone",
+      "name": "carpet_zone",
+      "label": "地毯区域",
+      "cleanCondition": "noItems",
+      "points": [
+        {
+          "x": 235
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "t01",
+      "name": "外卖盒",
+      "type": [
+        "trash"
+      ],
+      "x": 180,
+      "y": 420,
+      "zIndex": 5
+    },
+    {
+      "id": "t02",
+      "name": "空饮料瓶",
+      "type": [
+        "trash"
+      ],
+      "x": 240,
+      "y": 480,
+      "zIndex": 4
+    },
+    {
+      "id": "t03",
+      "name": "脏纸团",
+      "type": [
+        "trash"
+      ],
+      "x": 320,
+      "y": 440,
+      "zIndex": 6
+    },
+    {
+      "id": "t04",
+      "name": "快递纸箱",
+      "type": [
+        "trash"
+      ],
+      "x": 420,
+      "y": 500,
+      "zIndex": 3
+    },
+    {
+      "id": "t05",
+      "name": "用完的护肤品",
+      "type": [
+        "trash"
+      ],
+      "x": 500,
+      "y": 460,
+      "zIndex": 5
+    },
+    {
+      "id": "t06",
+      "name": "零食袋",
+      "type": [
+        "trash"
+      ],
+      "x": 560,
+      "y": 520,
+      "zIndex": 4
+    },
+    {
+      "id": "t07",
+      "name": "空咖啡杯",
+      "type": [
+        "trash"
+      ],
+      "x": 620,
+      "y": 480,
+      "zIndex": 6
+    },
+    {
+      "id": "t08",
+      "name": "废纸巾",
+      "type": [
+        "trash"
+      ],
+      "x": 680,
+      "y": 440,
+      "zIndex": 5
+    },
+    {
+      "id": "t09",
+      "name": "过期传单",
+      "type": [
+        "trash"
+      ],
+      "x": 200,
+      "y": 360,
+      "zIndex": 7
+    },
+    {
+      "id": "t10",
+      "name": "塑料袋",
+      "type": [
+        "trash"
+      ],
+      "x": 280,
+      "y": 520,
+      "zIndex": 4
+    },
+    {
+      "id": "t11",
+      "name": "空药盒",
+      "type": [
+        "trash"
+      ],
+      "x": 360,
+      "y": 380,
+      "zIndex": 6
+    },
+    {
+      "id": "t12",
+      "name": "脏袜子",
+      "type": [
+        "trash"
+      ],
+      "x": 440,
+      "y": 420,
+      "zIndex": 5
+    },
+    {
+      "id": "t13",
+      "name": "外卖筷子",
+      "type": [
+        "trash"
+      ],
+      "x": 520,
+      "y": 540,
+      "zIndex": 3
+    },
+    {
+      "id": "t14",
+      "name": "空罐头",
+      "type": [
+        "trash"
+      ],
+      "x": 600,
+      "y": 400,
+      "zIndex": 6
+    },
+    {
+      "id": "t15",
+      "name": "碎包装纸",
+      "type": [
+        "trash"
+      ],
+      "x": 660,
+      "y": 500,
+      "zIndex": 4
+    },
+    {
+      "id": "t16",
+      "name": "旧报纸",
+      "type": [
+        "trash"
+      ],
+      "x": 720,
+      "y": 460,
+      "zIndex": 5
+    },
+    {
+      "id": "t17",
+      "name": "空酸奶杯",
+      "type": [
+        "trash"
+      ],
+      "x": 160,
+      "y": 500,
+      "zIndex": 4
+    },
+    {
+      "id": "t18",
+      "name": "脏餐巾",
+      "type": [
+        "trash"
+      ],
+      "x": 380,
+      "y": 540,
+      "zIndex": 3
+    },
+    {
+      "id": "t19",
+      "name": "快递泡沫",
+      "type": [
+        "trash"
+      ],
+      "x": 480,
+      "y": 380,
+      "zIndex": 7
+    },
+    {
+      "id": "t20",
+      "name": "空酒瓶",
+      "type": [
+        "trash"
+      ],
+      "x": 740,
+      "y": 520,
+      "zIndex": 4
+    },
+    {
+      "id": "p01",
+      "name": "抱枕",
+      "type": [
+        "placeable"
+      ],
+      "x": 140,
+      "y": 200,
+      "zIndex": 8
+    },
+    {
+      "id": "p02",
+      "name": "遥控器",
+      "type": [
+        "placeable"
+      ],
+      "x": 300,
+      "y": 300,
+      "zIndex": 9
+    },
+    {
+      "id": "p03",
+      "name": "杂志",
+      "type": [
+        "placeable"
+      ],
+      "x": 350,
+      "y": 320,
+      "zIndex": 8
+    },
+    {
+      "id": "p04",
+      "name": "书",
+      "type": [
+        "placeable"
+      ],
+      "x": 220,
+      "y": 280,
+      "zIndex": 7
+    },
+    {
+      "id": "p05",
+      "name": "毯子",
+      "type": [
+        "placeable"
+      ],
+      "x": 260,
+      "y": 240,
+      "zIndex": 6
+    },
+    {
+      "id": "b01",
+      "name": "男款卫衣",
+      "type": [
+        "boyfriend"
+      ],
+      "x": 160,
+      "y": 260,
+      "zIndex": 10
+    },
+    {
+      "id": "b02",
+      "name": "男鞋",
+      "type": [
+        "boyfriend"
+      ],
+      "x": 400,
+      "y": 460,
+      "zIndex": 8
+    },
+    {
+      "id": "b03",
+      "name": "游戏手柄",
+      "type": [
+        "boyfriend"
+      ],
+      "x": 580,
+      "y": 340,
+      "zIndex": 9
+    },
+    {
+      "id": "b04",
+      "name": "男士剃须刀",
+      "type": [
+        "boyfriend"
+      ],
+      "x": 640,
+      "y": 360,
+      "zIndex": 8
+    },
+    {
+      "id": "b05",
+      "name": "男式T恤",
+      "type": [
+        "boyfriend"
+      ],
+      "x": 200,
+      "y": 320,
+      "zIndex": 9
+    },
+    {
+      "id": "b06",
+      "name": "运动手环",
+      "type": [
+        "boyfriend"
+      ],
+      "x": 460,
+      "y": 340,
+      "zIndex": 7
+    },
+    {
+      "id": "b07",
+      "name": "男士香水",
+      "type": [
+        "boyfriend"
+      ],
+      "x": 700,
+      "y": 380,
+      "zIndex": 8
+    },
+    {
+      "id": "b08",
+      "name": "篮球",
+      "type": [
+        "boyfriend",
+        "story"
+      ],
+      "x": 540,
+      "y": 420,
+      "zIndex": 6,
+      "storyTopicId": "basketball"
+    },
+    {
+      "id": "s01",
+      "name": "演唱会门票",
+      "type": [
+        "story"
+      ],
+      "x": 320,
+      "y": 360,
+      "zIndex": 10,
+      "storyTopicId": "concert"
+    },
+    {
+      "id": "s02",
+      "name": "拍立得照片",
+      "type": [
+        "story"
+      ],
+      "x": 480,
+      "y": 300,
+      "zIndex": 11,
+      "storyTopicId": "polaroid"
+    },
+    {
+      "id": "s03",
+      "name": "情侣马克杯",
+      "type": [
+        "boyfriend",
+        "story"
+      ],
+      "x": 380,
+      "y": 300,
+      "zIndex": 9,
+      "storyTopicId": "mug"
+    }
+  ]
+}

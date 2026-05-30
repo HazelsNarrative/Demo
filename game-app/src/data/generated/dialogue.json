@@ -1,0 +1,267 @@
+{
+  "itemTriggers": {
+    "s01": {
+      "topicId": "concert",
+      "note": "演唱会门票"
+    },
+    "s02": {
+      "topicId": "polaroid",
+      "note": "拍立得照片"
+    },
+    "s03": {
+      "topicId": "mug",
+      "note": "情侣马克杯"
+    },
+    "b08": {
+      "topicId": "basketball",
+      "note": "篮球"
+    }
+  },
+  "topics": {
+    "concert": {
+      "title": "演唱会门票",
+      "startNodeId": "concert_1"
+    },
+    "polaroid": {
+      "title": "拍立得照片",
+      "startNodeId": "polaroid_1"
+    },
+    "mug": {
+      "title": "情侣马克杯",
+      "startNodeId": "mug_1"
+    },
+    "basketball": {
+      "title": "篮球",
+      "startNodeId": "basketball_1"
+    }
+  },
+  "nodes": {
+    "concert_1": {
+      "id": "concert_1",
+      "speaker": "林夏",
+      "text": "其实那天挺开心的。我们挤在人群里，他一直在笑。",
+      "topicId": "concert",
+      "choices": [
+        {
+          "id": "c1",
+          "text": "为什么分手？",
+          "nextNodeId": "concert_2"
+        },
+        {
+          "id": "c2",
+          "text": "你还喜欢他？",
+          "nextNodeId": "concert_3"
+        },
+        {
+          "id": "c3",
+          "text": "先不聊这个",
+          "nextNodeId": "concert_end"
+        }
+      ]
+    },
+    "concert_2": {
+      "id": "concert_2",
+      "speaker": "林夏",
+      "text": "后来他总是说忙。忙到连一条消息都懒得回。",
+      "choices": [
+        {
+          "id": "c4",
+          "text": "这确实让人心寒",
+          "nextNodeId": "concert_4",
+          "endingFlag": "understanding"
+        },
+        {
+          "id": "c5",
+          "text": "也许他有自己的难处",
+          "nextNodeId": "concert_5",
+          "endingFlag": "forgiving"
+        }
+      ]
+    },
+    "concert_3": {
+      "id": "concert_3",
+      "speaker": "林夏",
+      "text": "……我不知道。可能只是不甘心吧。",
+      "choices": [
+        {
+          "id": "c6",
+          "text": "不甘心很正常",
+          "nextNodeId": "concert_end",
+          "endingFlag": "understanding"
+        }
+      ]
+    },
+    "concert_4": {
+      "id": "concert_4",
+      "speaker": "林夏",
+      "text": "谢谢你。我想我需要把过去收好，才能往前走。",
+      "choices": [
+        {
+          "id": "c7",
+          "text": "嗯，我陪你整理",
+          "nextNodeId": "concert_end",
+          "endingFlag": "understanding"
+        }
+      ]
+    },
+    "concert_5": {
+      "id": "concert_5",
+      "speaker": "林夏",
+      "text": "也许吧。但我已经等太久了。",
+      "choices": [
+        {
+          "id": "c8",
+          "text": "你值得被认真对待",
+          "nextNodeId": "concert_end",
+          "endingFlag": "understanding"
+        }
+      ]
+    },
+    "concert_end": {
+      "id": "concert_end",
+      "speaker": "林夏",
+      "text": "……嗯。继续整理吧。",
+      "topicId": "concert"
+    },
+    "polaroid_1": {
+      "id": "polaroid_1",
+      "speaker": "林夏",
+      "text": "这是我们在海边拍的。那天风很大，他帮我挡风。",
+      "topicId": "polaroid",
+      "choices": [
+        {
+          "id": "p1",
+          "text": "听起来很温柔",
+          "nextNodeId": "polaroid_2",
+          "endingFlag": "understanding"
+        },
+        {
+          "id": "p2",
+          "text": "后来变了吗？",
+          "nextNodeId": "polaroid_3"
+        }
+      ]
+    },
+    "polaroid_2": {
+      "id": "polaroid_2",
+      "speaker": "林夏",
+      "text": "是啊。所以扔掉才这么难。",
+      "topicId": "polaroid"
+    },
+    "polaroid_3": {
+      "id": "polaroid_3",
+      "speaker": "林夏",
+      "text": "变了。人不会突然变，是一点一点变的。",
+      "choices": [
+        {
+          "id": "p3",
+          "text": "你能察觉到，已经很勇敢了",
+          "nextNodeId": "polaroid_2",
+          "endingFlag": "understanding"
+        }
+      ]
+    },
+    "mug_1": {
+      "id": "mug_1",
+      "speaker": "林夏",
+      "text": "情侣杯……买的时候他说，一个给你，一个给我。",
+      "topicId": "mug",
+      "choices": [
+        {
+          "id": "m1",
+          "text": "他的那个还在吗？",
+          "nextNodeId": "mug_2"
+        },
+        {
+          "id": "m2",
+          "text": "放进纸箱吧",
+          "nextNodeId": "mug_end",
+          "endingFlag": "decisive"
+        }
+      ]
+    },
+    "mug_2": {
+      "id": "mug_2",
+      "speaker": "林夏",
+      "text": "他带走了。只留下我这个。",
+      "choices": [
+        {
+          "id": "m3",
+          "text": "那这份心意，到此为止吧",
+          "nextNodeId": "mug_end",
+          "endingFlag": "decisive"
+        },
+        {
+          "id": "m4",
+          "text": "留着也没关系",
+          "nextNodeId": "mug_end",
+          "endingFlag": "forgiving"
+        }
+      ]
+    },
+    "mug_end": {
+      "id": "mug_end",
+      "speaker": "林夏",
+      "text": "嗯……我知道该怎么做了。",
+      "topicId": "mug"
+    },
+    "basketball_1": {
+      "id": "basketball_1",
+      "speaker": "林夏",
+      "text": "他爱打篮球。以前周末都会去球场。",
+      "topicId": "basketball",
+      "choices": [
+        {
+          "id": "bb1",
+          "text": "要帮他留着吗？",
+          "nextNodeId": "basketball_2"
+        },
+        {
+          "id": "bb2",
+          "text": "放进纸箱就好",
+          "nextNodeId": "basketball_end",
+          "endingFlag": "decisive"
+        }
+      ]
+    },
+    "basketball_2": {
+      "id": "basketball_2",
+      "speaker": "林夏",
+      "text": "不留了。这不是我的爱好，只是他的。",
+      "choices": [
+        {
+          "id": "bb3",
+          "text": "断舍离，也包括这个",
+          "nextNodeId": "basketball_end",
+          "endingFlag": "decisive"
+        }
+      ]
+    },
+    "basketball_end": {
+      "id": "basketball_end",
+      "speaker": "林夏",
+      "text": "谢谢你帮我分清楚。",
+      "topicId": "basketball"
+    }
+  },
+  "endings": {
+    "new_beginning": {
+      "title": "新的开始",
+      "text": "房间终于干净了。林夏看着窗外，第一次觉得呼吸顺畅。她把过去装进纸箱，也把未来留给了自己。",
+      "condition": {
+        "flag": "understanding"
+      }
+    },
+    "quiet_closure": {
+      "title": "安静的告别",
+      "text": "林夏没有多说什么，只是把最后一件物品放进了纸箱。有些告别不需要答案，只需要勇气。",
+      "condition": {
+        "flag": "decisive"
+      }
+    },
+    "default": {
+      "title": "整理完成",
+      "text": "房间焕然一新。林夏轻轻说：「谢谢你陪我做这些。」"
+    }
+  }
+}
